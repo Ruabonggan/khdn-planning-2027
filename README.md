@@ -8,9 +8,4 @@ Bản demo độc lập phục vụ phỏng vấn, không phải sản phẩm ch
 
 Chọn nhánh `main`, tệp `app.py` và Python 3.13. Ứng dụng đọc dữ liệu mẫu từ `data/demo.json`, không cần khóa API.
 
-## Chạy trên máy
 
-```sh
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
